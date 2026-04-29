@@ -92,10 +92,11 @@ function M.apply(config)
     pane_go_up,
 
     -- navigation rapide
-    pane_go_left_fast,
-    pane_go_right_fast,
-    pane_go_down_fast,
-    pane_go_up_fast,
+    -- not pratical...
+    -- pane_go_left_fast,
+    -- pane_go_right_fast,
+    -- pane_go_down_fast,
+    -- pane_go_up_fast,
 
     -- resize
     resize_left,
